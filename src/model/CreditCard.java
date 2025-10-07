@@ -40,8 +40,7 @@ public class CreditCard extends PaymentMethod{
 
     @Override
     public String toString() {
-        return "CreditCard [card_cvv=" + card_cvv + ", card_number=" + card_number + ", card_expirationDate="
-                + card_expirationDate + ", Account Owner= "+getOwner()+"]";
+        return "Credit Card \nCard Number:"+getCard_number()+"\nAccount Owner= "+getOwner();
     }
 
     public void proccesPayment(){

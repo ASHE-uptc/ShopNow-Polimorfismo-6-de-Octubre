@@ -28,7 +28,7 @@ public class BankTransfer extends PaymentMethod {
 
     @Override
     public String toString() {
-        return "BankTransfer [accountname=" + accountnumber + ", bank_name=" + bank_name + ", Account Owner= "+getOwner()+"]";
+        return "BankTransfer\nAccount Number: " + accountnumber + "\nBank: " + bank_name + "\nAccount Owner: "+getOwner();
     }
 
     public void proccesPayment(){

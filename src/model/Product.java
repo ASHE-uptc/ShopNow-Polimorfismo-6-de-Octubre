@@ -26,7 +26,7 @@ public class Product {
     
     @Override
     public String toString() {
-        return "Product [pro_name=" + pro_name + ", pro_id=" + pro_id + ", pro_price=" + pro_price + "]";
+        return "\nID: " + pro_id + "\nProduct: " + pro_name + "\nPrice=" + pro_price+"\n[:::::::::::::::::::::::::::::::::::::::]";
     }
 
     public void pro_showInfo(){

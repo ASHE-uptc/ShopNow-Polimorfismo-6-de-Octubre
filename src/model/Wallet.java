@@ -18,7 +18,7 @@ public class Wallet extends PaymentMethod{
 
     @Override
     public String toString() {
-        return "Wallet [wallet_id=" + wallet_id + ", Account Owner= "+getOwner()+"]";
+        return "Wallet \nWallet ID: " + wallet_id + "\nAccount Owner= "+getOwner();
     }
 
     public void proccesPayment(){
