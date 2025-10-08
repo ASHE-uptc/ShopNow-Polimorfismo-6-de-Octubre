@@ -22,11 +22,10 @@ public class ProductLoader{
                 }
 
             } catch (FileNotFoundException e) {
-                // TODO Auto-generated catch block
+                System.out.println("File Not Found.");
                 e.printStackTrace();
             } catch (IOException e) {
-                // TODO Auto-generated catch block
-                System.out.println("There is a problem loading the file"+ e.getMessage());
+                System.out.println("There is a problem loading the file"+ e.getMessage());   
             }
             return products;
         }

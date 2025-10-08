@@ -57,6 +57,7 @@ public class App {
                     }
                 
                     orderProducts.add(product_selected);
+                    
                     System.out.println("You have added: " + product_selected.getPro_name() + "\n");
                 
                     boolean adding = true;
@@ -169,9 +170,6 @@ public class App {
                     break;
             }
         }
-        
-
         System.out.println("Order Expiration: "+LocalDate.now().plusDays(1));
-
     }
 }

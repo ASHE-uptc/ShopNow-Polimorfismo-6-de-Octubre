@@ -47,13 +47,12 @@ public class Order {
         return ord_paymethod;
     }
 
-
     public void setOrd_paymethod(PaymentMethod ord_paymethod) {
         this.ord_paymethod = ord_paymethod;
     }
 
     public void processOrder(){
-        System.out.println("Proccessing Order...");
+        System.out.println("Proccessing Order..."); 
         System.out.println("\nShopNow Order /*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*");
         System.out.println("Order ID: "+ord_id+"--------------------------------------------");
         System.out.println("Order Date: "+LocalDateTime.now()+"\n");
@@ -91,4 +90,9 @@ public class Order {
         }
         return total;
     }
+
+
+
+
+
 }
